@@ -1,0 +1,376 @@
+{
+    "meta": {
+        "sheet_width": 512,
+        "sheet_height": 256,
+        "cell_width": 64,
+        "cell_height": 64,
+        "columns": 8,
+        "rows": 4,
+        "total_sprites": 32,
+        "recommended_fps": 10,
+        "loop": true,
+        "image_format": "PNG",
+        "transparency": true,
+        "description": "Oneko-style pixel-art chibi character 32-frame looping dance animation sprite sheet."
+    },
+    "animations": {
+        "dance_loop": {
+            "description": "Complete 32-frame energetic, cute looping dance sequence with sways, bounce, hip swings, and a 360-degree spin.",
+            "frameCount": 32,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 0,
+                    "col": 0,
+                    "x": 0,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "prep",
+                    "description": "Standing in a relaxed front-facing pose, smiling, preparing to dance"
+                },
+                {
+                    "frame": 1,
+                    "row": 0,
+                    "col": 1,
+                    "x": 64,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "prep",
+                    "description": "Lifting foot slightly and raising hands to start moving"
+                },
+                {
+                    "frame": 2,
+                    "row": 0,
+                    "col": 2,
+                    "x": 128,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "lean_arm_out",
+                    "description": "Leaning to the side with one arm extended outward and cheerful open smile"
+                },
+                {
+                    "frame": 3,
+                    "row": 0,
+                    "col": 3,
+                    "x": 192,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sway",
+                    "description": "Centered bounce with arms up and happy closed-eye smile"
+                },
+                {
+                    "frame": 4,
+                    "row": 0,
+                    "col": 4,
+                    "x": 256,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sway",
+                    "description": "Leaning to the opposite side, shifting weight with closed-eye smile"
+                },
+                {
+                    "frame": 5,
+                    "row": 0,
+                    "col": 5,
+                    "x": 320,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "lean_arm_out",
+                    "description": "Extending opposite arm outward while shifting weight"
+                },
+                {
+                    "frame": 6,
+                    "row": 0,
+                    "col": 6,
+                    "x": 384,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "step_swing",
+                    "description": "Stepping sideways while swinging arms across body"
+                },
+                {
+                    "frame": 7,
+                    "row": 0,
+                    "col": 7,
+                    "x": 448,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "step_swing",
+                    "description": "Alternating side step with opposite arm swing"
+                },
+                {
+                    "frame": 8,
+                    "row": 1,
+                    "col": 0,
+                    "x": 0,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "crouch",
+                    "description": "Bending knees into a crouch with arms out, preparing to bounce upward"
+                },
+                {
+                    "frame": 9,
+                    "row": 1,
+                    "col": 1,
+                    "x": 64,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "bounce_up",
+                    "description": "Springing upward with both arms raised and excited smile"
+                },
+                {
+                    "frame": 10,
+                    "row": 1,
+                    "col": 2,
+                    "x": 128,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "bounce_peak",
+                    "description": "Peak of jump with both arms raised, joyful closed-eye smile, and pixel sparkles"
+                },
+                {
+                    "frame": 11,
+                    "row": 1,
+                    "col": 3,
+                    "x": 192,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "land",
+                    "description": "Landing softly with bent knees and arms out for balance"
+                },
+                {
+                    "frame": 12,
+                    "row": 1,
+                    "col": 4,
+                    "x": 256,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "cute_pose",
+                    "description": "Leaning left with hands near cheeks and happy closed-eye expression"
+                },
+                {
+                    "frame": 13,
+                    "row": 1,
+                    "col": 5,
+                    "x": 320,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "clap",
+                    "description": "Centered pose clapping hands together with cheerful closed-eye smile"
+                },
+                {
+                    "frame": 14,
+                    "row": 1,
+                    "col": 6,
+                    "x": 384,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "cute_pose",
+                    "description": "Leaning right with hands near cheeks and happy expression"
+                },
+                {
+                    "frame": 15,
+                    "row": 1,
+                    "col": 7,
+                    "x": 448,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "open_arms",
+                    "description": "Stepping out with both arms spread wide and open smile"
+                },
+                {
+                    "frame": 16,
+                    "row": 2,
+                    "col": 0,
+                    "x": 0,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "hip_sway",
+                    "description": "Swaying hips with right arm raised in a playful wave"
+                },
+                {
+                    "frame": 17,
+                    "row": 2,
+                    "col": 1,
+                    "x": 64,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "hip_sway",
+                    "description": "Swaying hips opposite side with left arm raised in a wave"
+                },
+                {
+                    "frame": 18,
+                    "row": 2,
+                    "col": 2,
+                    "x": 128,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "arm_swing",
+                    "description": "Turning slightly sideways, swinging arms rhythmically"
+                },
+                {
+                    "frame": 19,
+                    "row": 2,
+                    "col": 3,
+                    "x": 192,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "arm_swing",
+                    "description": "Stepping out with left arm raised and right arm extended"
+                },
+                {
+                    "frame": 20,
+                    "row": 2,
+                    "col": 4,
+                    "x": 256,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "arm_swing",
+                    "description": "Stepping opposite side with right arm raised and left arm extended"
+                },
+                {
+                    "frame": 21,
+                    "row": 2,
+                    "col": 5,
+                    "x": 320,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "point",
+                    "description": "Hip sway while pointing playfully to the right"
+                },
+                {
+                    "frame": 22,
+                    "row": 2,
+                    "col": 6,
+                    "x": 384,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "point",
+                    "description": "Hip sway while pointing playfully to the left"
+                },
+                {
+                    "frame": 23,
+                    "row": 2,
+                    "col": 7,
+                    "x": 448,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "spin_prep",
+                    "description": "Shifting stance and turning slightly to initiate spin"
+                },
+                {
+                    "frame": 24,
+                    "row": 3,
+                    "col": 0,
+                    "x": 0,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "spin_1",
+                    "description": "Starting 360-degree spin, front-right three-quarter view"
+                },
+                {
+                    "frame": 25,
+                    "row": 3,
+                    "col": 1,
+                    "x": 64,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "spin_2",
+                    "description": "Spinning through right profile view"
+                },
+                {
+                    "frame": 26,
+                    "row": 3,
+                    "col": 2,
+                    "x": 128,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "spin_3",
+                    "description": "Spinning through rear-right three-quarter view showing pink backpack"
+                },
+                {
+                    "frame": 27,
+                    "row": 3,
+                    "col": 3,
+                    "x": 192,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "spin_4",
+                    "description": "Mid-spin full back view showing hood and pink backpack"
+                },
+                {
+                    "frame": 28,
+                    "row": 3,
+                    "col": 4,
+                    "x": 256,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "spin_5",
+                    "description": "Spinning through rear-left three-quarter view"
+                },
+                {
+                    "frame": 29,
+                    "row": 3,
+                    "col": 5,
+                    "x": 320,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "spin_6",
+                    "description": "Spinning through profile view completing the turn"
+                },
+                {
+                    "frame": 30,
+                    "row": 3,
+                    "col": 6,
+                    "x": 384,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "spin_7",
+                    "description": "Finishing spin, turning back to front with arms out for balance"
+                },
+                {
+                    "frame": 31,
+                    "row": 3,
+                    "col": 7,
+                    "x": 448,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "reset",
+                    "description": "Returning to front-facing standing pose to loop seamlessly into frame 0"
+                }
+            ]
+        }
+    }
+}

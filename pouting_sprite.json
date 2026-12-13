@@ -1,0 +1,200 @@
+{
+    "meta": {
+        "sheet_width": 256,
+        "sheet_height": 256,
+        "cell_width": 64,
+        "cell_height": 64,
+        "columns": 4,
+        "rows": 4,
+        "total_sprites": 16,
+        "recommended_fps": 8,
+        "loop": true,
+        "image_format": "PNG",
+        "transparency": true,
+        "description": "Oneko-style pixel-art chibi character 16-frame pouting animation sprite sheet."
+    },
+    "animations": {
+        "pouting": {
+            "description": "Cute, expressive 16-frame pouting animation transitioning from neutral to crossed-arms grumpy pout with foot tap and loop transition.",
+            "frameCount": 16,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 0,
+                    "col": 0,
+                    "x": 0,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "becoming_annoyed",
+                    "description": "Standing normally facing forward with a neutral expression"
+                },
+                {
+                    "frame": 1,
+                    "row": 0,
+                    "col": 1,
+                    "x": 64,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "becoming_annoyed",
+                    "description": "Eyebrows lowered slightly with a displeased frown"
+                },
+                {
+                    "frame": 2,
+                    "row": 0,
+                    "col": 2,
+                    "x": 128,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "becoming_annoyed",
+                    "description": "Shifting stance slightly and looking away with a small frown"
+                },
+                {
+                    "frame": 3,
+                    "row": 0,
+                    "col": 3,
+                    "x": 192,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "becoming_annoyed",
+                    "description": "Facing forward with cheeks puffed slightly, starting to pout"
+                },
+                {
+                    "frame": 4,
+                    "row": 1,
+                    "col": 0,
+                    "x": 0,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "arms_crossed",
+                    "description": "Bringing one arm across her chest while frowning"
+                },
+                {
+                    "frame": 5,
+                    "row": 1,
+                    "col": 1,
+                    "x": 64,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "arms_crossed",
+                    "description": "Bringing the other arm across, completing the crossed-arms pose"
+                },
+                {
+                    "frame": 6,
+                    "row": 1,
+                    "col": 2,
+                    "x": 128,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "arms_crossed",
+                    "description": "Holding arms crossed with a cute grumpy pout"
+                },
+                {
+                    "frame": 7,
+                    "row": 1,
+                    "col": 3,
+                    "x": 192,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "arms_crossed",
+                    "description": "Turning and tilting head away to the right with arms crossed"
+                },
+                {
+                    "frame": 8,
+                    "row": 2,
+                    "col": 0,
+                    "x": 0,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "expressive_pouting",
+                    "description": "Facing forward with arms crossed, narrowed eyes, and puffed cheeks"
+                },
+                {
+                    "frame": 9,
+                    "row": 2,
+                    "col": 1,
+                    "x": 64,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "expressive_pouting",
+                    "description": "Arms crossed, tapping foot impatiently with small motion lines"
+                },
+                {
+                    "frame": 10,
+                    "row": 2,
+                    "col": 2,
+                    "x": 128,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "expressive_pouting",
+                    "description": "Arms crossed, glancing sideways with a grumpy pout"
+                },
+                {
+                    "frame": 11,
+                    "row": 2,
+                    "col": 3,
+                    "x": 192,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "expressive_pouting",
+                    "description": "Facing forward with arms crossed, eyes closed in exaggerated cute annoyance"
+                },
+                {
+                    "frame": 12,
+                    "row": 3,
+                    "col": 0,
+                    "x": 0,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "loop_transition",
+                    "description": "Shifting weight to the side while keeping arms crossed"
+                },
+                {
+                    "frame": 13,
+                    "row": 3,
+                    "col": 1,
+                    "x": 64,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "loop_transition",
+                    "description": "Facing forward with arms crossed as her expression softens slightly"
+                },
+                {
+                    "frame": 14,
+                    "row": 3,
+                    "col": 2,
+                    "x": 128,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "loop_transition",
+                    "description": "Returning to the grumpy pouting expression with arms crossed"
+                },
+                {
+                    "frame": 15,
+                    "row": 3,
+                    "col": 3,
+                    "x": 192,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "loop_transition",
+                    "description": "Holding the crossed-arms puffed-cheek pouting pose to loop seamlessly"
+                }
+            ]
+        }
+    }
+}

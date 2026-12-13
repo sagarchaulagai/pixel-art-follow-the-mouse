@@ -1,0 +1,200 @@
+{
+    "meta": {
+        "sheet_width": 256,
+        "sheet_height": 256,
+        "cell_width": 64,
+        "cell_height": 64,
+        "columns": 4,
+        "rows": 4,
+        "total_sprites": 16,
+        "recommended_fps": 8,
+        "loop": true,
+        "image_format": "PNG",
+        "transparency": true,
+        "description": "Oneko-style pixel-art chibi character 16-frame drinking boba milk tea animation sprite sheet."
+    },
+    "animations": {
+        "drink_boba": {
+            "description": "Cute, relaxed 16-frame animation of the character sipping milk tea with tapioca pearls through a wide straw.",
+            "frameCount": 16,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 0,
+                    "col": 0,
+                    "x": 0,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "preparing_to_drink",
+                    "description": "Standing normally facing forward, smiling while holding the boba cup"
+                },
+                {
+                    "frame": 1,
+                    "row": 0,
+                    "col": 1,
+                    "x": 64,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "preparing_to_drink",
+                    "description": "Looking excitedly at the boba drink with a bright open smile"
+                },
+                {
+                    "frame": 2,
+                    "row": 0,
+                    "col": 2,
+                    "x": 128,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "preparing_to_drink",
+                    "description": "Raising the boba cup up toward her mouth"
+                },
+                {
+                    "frame": 3,
+                    "row": 0,
+                    "col": 3,
+                    "x": 192,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "preparing_to_drink",
+                    "description": "Positioning the wide straw right near her mouth"
+                },
+                {
+                    "frame": 4,
+                    "row": 1,
+                    "col": 0,
+                    "x": 0,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "drinking",
+                    "description": "Beginning to sip through the straw"
+                },
+                {
+                    "frame": 5,
+                    "row": 1,
+                    "col": 1,
+                    "x": 64,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "drinking",
+                    "description": "Sipping steadily with the cup held slightly lower"
+                },
+                {
+                    "frame": 6,
+                    "row": 1,
+                    "col": 2,
+                    "x": 128,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "drinking",
+                    "description": "Continuing to sip with happy, relaxed closed eyes"
+                },
+                {
+                    "frame": 7,
+                    "row": 1,
+                    "col": 3,
+                    "x": 192,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "drinking",
+                    "description": "Sipping happily with subtle cheek movement and relaxed closed eyes"
+                },
+                {
+                    "frame": 8,
+                    "row": 2,
+                    "col": 0,
+                    "x": 0,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "enjoying_boba",
+                    "description": "Lowering the cup slightly with a cute, content expression"
+                },
+                {
+                    "frame": 9,
+                    "row": 2,
+                    "col": 1,
+                    "x": 64,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "enjoying_boba",
+                    "description": "Cheeks puffed slightly while happily chewing a tapioca pearl"
+                },
+                {
+                    "frame": 10,
+                    "row": 2,
+                    "col": 2,
+                    "x": 128,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "enjoying_boba",
+                    "description": "Looking delighted with an open smile and a tiny happy bounce"
+                },
+                {
+                    "frame": 11,
+                    "row": 2,
+                    "col": 3,
+                    "x": 192,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "enjoying_boba",
+                    "description": "Raising the cup to take another sip through the straw"
+                },
+                {
+                    "frame": 12,
+                    "row": 3,
+                    "col": 0,
+                    "x": 0,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "finishing",
+                    "description": "Finishing her sip with happy closed eyes and puffed cheeks"
+                },
+                {
+                    "frame": 13,
+                    "row": 3,
+                    "col": 1,
+                    "x": 64,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "finishing",
+                    "description": "Closing her eyes with a warm, satisfied smile while holding the cup"
+                },
+                {
+                    "frame": 14,
+                    "row": 3,
+                    "col": 2,
+                    "x": 128,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "finishing",
+                    "description": "Smiling happily while holding the boba cup"
+                },
+                {
+                    "frame": 15,
+                    "row": 3,
+                    "col": 3,
+                    "x": 192,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "finishing",
+                    "description": "Returning to the original relaxed front-facing pose holding the boba cup to loop seamlessly"
+                }
+            ]
+        }
+    }
+}

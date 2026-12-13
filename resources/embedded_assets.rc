@@ -1,0 +1,9 @@
+#include "resource.h"
+
+IDR_ANIMATIONS_JSON       RCDATA "../assets_optimized/animations.json"
+IDR_ATLAS_CHARACTER       RCDATA "../assets_optimized/character_atlas.png"
+IDR_ATLAS_DANCING         RCDATA "../assets_optimized/dancing_atlas.png"
+IDR_ATLAS_DRINKING_BOBA   RCDATA "../assets_optimized/drinking_boba_atlas.png"
+IDR_ATLAS_EATING_MARTABAK RCDATA "../assets_optimized/eating_martabak_atlas.png"
+IDR_ATLAS_NEON_SPRINT     RCDATA "../assets_optimized/neon_sprint_atlas.png"
+IDR_ATLAS_POUTING         RCDATA "../assets_optimized/pouting_atlas.png"

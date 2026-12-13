@@ -1,0 +1,200 @@
+{
+    "meta": {
+        "sheet_width": 256,
+        "sheet_height": 256,
+        "cell_width": 64,
+        "cell_height": 64,
+        "columns": 4,
+        "rows": 4,
+        "total_sprites": 16,
+        "recommended_fps": 8,
+        "loop": true,
+        "image_format": "PNG",
+        "transparency": true,
+        "description": "Oneko-style pixel-art chibi character 16-frame eating martabak manis animation sprite sheet."
+    },
+    "animations": {
+        "eat_martabak": {
+            "description": "Cute, cozy 16-frame animation of the character happily eating a piece of Indonesian martabak manis with chocolate and cheese filling.",
+            "frameCount": 16,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 0,
+                    "col": 0,
+                    "x": 0,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "getting_ready",
+                    "description": "Standing normally facing forward, holding a piece of martabak manis"
+                },
+                {
+                    "frame": 1,
+                    "row": 0,
+                    "col": 1,
+                    "x": 64,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "getting_ready",
+                    "description": "Looking down happily at the martabak"
+                },
+                {
+                    "frame": 2,
+                    "row": 0,
+                    "col": 2,
+                    "x": 128,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "getting_ready",
+                    "description": "Raising the martabak up toward her mouth"
+                },
+                {
+                    "frame": 3,
+                    "row": 0,
+                    "col": 3,
+                    "x": 192,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "getting_ready",
+                    "description": "Opening her mouth slightly, preparing to take a bite"
+                },
+                {
+                    "frame": 4,
+                    "row": 1,
+                    "col": 0,
+                    "x": 0,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "taking_bite",
+                    "description": "Taking a small bite of the martabak"
+                },
+                {
+                    "frame": 5,
+                    "row": 1,
+                    "col": 1,
+                    "x": 64,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "taking_bite",
+                    "description": "Lowering the martabak slightly away from her mouth with a bite taken out"
+                },
+                {
+                    "frame": 6,
+                    "row": 1,
+                    "col": 2,
+                    "x": 128,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "taking_bite",
+                    "description": "Closing her eyes with a happy, blissful smile"
+                },
+                {
+                    "frame": 7,
+                    "row": 1,
+                    "col": 3,
+                    "x": 192,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "taking_bite",
+                    "description": "Beginning to chew happily while shifting slightly"
+                },
+                {
+                    "frame": 8,
+                    "row": 2,
+                    "col": 0,
+                    "x": 0,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "enjoying",
+                    "description": "Gentle chewing animation facing forward"
+                },
+                {
+                    "frame": 9,
+                    "row": 2,
+                    "col": 1,
+                    "x": 64,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "enjoying",
+                    "description": "Cheeks puffed slightly while chewing happily"
+                },
+                {
+                    "frame": 10,
+                    "row": 2,
+                    "col": 2,
+                    "x": 128,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "enjoying",
+                    "description": "Looking delighted with an open smile and a tiny happy bounce"
+                },
+                {
+                    "frame": 11,
+                    "row": 2,
+                    "col": 3,
+                    "x": 192,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "enjoying",
+                    "description": "Raising the martabak to take another small bite"
+                },
+                {
+                    "frame": 12,
+                    "row": 3,
+                    "col": 0,
+                    "x": 0,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "finishing",
+                    "description": "Chewing happily with eyes closed in delight"
+                },
+                {
+                    "frame": 13,
+                    "row": 3,
+                    "col": 1,
+                    "x": 64,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "finishing",
+                    "description": "Smiling warmly with satisfaction while holding the martabak"
+                },
+                {
+                    "frame": 14,
+                    "row": 3,
+                    "col": 2,
+                    "x": 128,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "finishing",
+                    "description": "Looking down fondly at the remaining martabak"
+                },
+                {
+                    "frame": 15,
+                    "row": 3,
+                    "col": 3,
+                    "x": 192,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "finishing",
+                    "description": "Returning to a relaxed front-facing pose holding the martabak to loop seamlessly"
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,109 @@
+#include <windows.h>
+#include "resource.h"
+
+IDI_APP_ICON ICON "app.ico"
+
+1 RT_MANIFEST "app.manifest"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION     1,0,0,0
+PRODUCTVERSION  1,0,0,0
+FILEFLAGSMASK   0x3fL
+FILEFLAGS       0x0L
+FILEOS          VOS_NT_WINDOWS32
+FILETYPE        VFT_APP
+FILESUBTYPE     0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName",      "DesktopCompanion"
+            VALUE "FileDescription",  "Lightweight Windows Desktop Companion"
+            VALUE "FileVersion",      "1.0.0.0"
+            VALUE "InternalName",     "DesktopCompanion"
+            VALUE "OriginalFilename", "DesktopCompanion.exe"
+            VALUE "ProductName",      "Desktop Companion"
+            VALUE "ProductVersion",   "1.0.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 0x04B0
+    END
+END
+
+IDD_SETTINGS DIALOGEX 0, 0, 310, 356
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Desktop Companion Settings"
+FONT 9, "Segoe UI", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "General", -1, 8, 6, 294, 46
+    AUTOCHECKBOX    "Show Companion", IDC_CHK_VISIBLE, 18, 19, 120, 12
+    AUTOCHECKBOX    "Start with Windows", IDC_CHK_STARTUP, 160, 19, 130, 12
+    AUTOCHECKBOX    "Enable Neon Sprinting", IDC_CHK_SPRINT, 18, 34, 125, 12
+    AUTOCHECKBOX    "Enable Random Animations", IDC_CHK_RANDOM_ANIM, 160, 34, 132, 12
+
+    GROUPBOX        "Movement && Appearance", -1, 8, 56, 294, 114
+    LTEXT           "Character Size (48-160 px):", -1, 18, 70, 108, 10
+    EDITTEXT        IDC_EDIT_CHAR_SIZE, 130, 68, 42, 14, ES_AUTOHSCROLL
+    LTEXT           "Stop Distance (px):", -1, 184, 70, 68, 10
+    EDITTEXT        IDC_EDIT_STOP_DIST, 254, 68, 40, 14, ES_AUTOHSCROLL
+
+    LTEXT           "Walk Speed (px/s):", -1, 18, 89, 108, 10
+    EDITTEXT        IDC_EDIT_WALK_SPEED, 130, 87, 42, 14, ES_AUTOHSCROLL
+    LTEXT           "Sprint Speed (px/s):", -1, 184, 89, 68, 10
+    EDITTEXT        IDC_EDIT_SPRINT_SPEED, 254, 87, 40, 14, ES_AUTOHSCROLL
+
+    LTEXT           "Sprint Distance (px):", -1, 18, 108, 108, 10
+    EDITTEXT        IDC_EDIT_SPRINT_DIST, 130, 106, 42, 14, ES_AUTOHSCROLL
+    LTEXT           "Sprint Cooldown (s):", -1, 184, 108, 68, 10
+    EDITTEXT        IDC_EDIT_SPRINT_COOLDOWN, 254, 106, 40, 14, ES_AUTOHSCROLL
+
+    LTEXT           "Mouse Vel. (px/s):", -1, 18, 127, 108, 10
+    EDITTEXT        IDC_EDIT_MOUSE_VEL, 130, 125, 42, 14, ES_AUTOHSCROLL
+    LTEXT           "Base Animation FPS:", -1, 184, 127, 68, 10
+    EDITTEXT        IDC_EDIT_ANIM_FPS, 254, 125, 40, 14, ES_AUTOHSCROLL
+
+    LTEXT           "Idle Sleep (sec):", -1, 18, 146, 108, 10
+    EDITTEXT        IDC_EDIT_SLEEP_TIMEOUT, 130, 144, 42, 14, ES_AUTOHSCROLL
+    LTEXT           "Cache Limit (MB):", -1, 184, 146, 68, 10
+    EDITTEXT        IDC_EDIT_CACHE_MB, 254, 144, 40, 14, ES_AUTOHSCROLL
+
+    GROUPBOX        "Personality Routines && Spontaneous Behavior", -1, 8, 174, 294, 150
+    LTEXT           "Eat/Boba Every (s):", -1, 18, 188, 108, 10
+    EDITTEXT        IDC_EDIT_SNACK_INTERVAL, 130, 186, 42, 14, ES_AUTOHSCROLL
+    LTEXT           "Corner Pout (s):", -1, 184, 188, 68, 10
+    EDITTEXT        IDC_EDIT_POUT_INTERVAL, 254, 186, 40, 14, ES_AUTOHSCROLL
+
+    LTEXT           "Yawn/Sleep Every (s):", -1, 18, 207, 108, 10
+    EDITTEXT        IDC_EDIT_SLEEP_INTERVAL, 130, 205, 42, 14, ES_AUTOHSCROLL
+
+    LTEXT           "Random Idle Min (s):", -1, 18, 226, 108, 10
+    EDITTEXT        IDC_EDIT_RAND_MIN, 130, 224, 42, 14, ES_AUTOHSCROLL
+    LTEXT           "Max (sec):", -1, 184, 226, 68, 10
+    EDITTEXT        IDC_EDIT_RAND_MAX, 254, 224, 40, 14, ES_AUTOHSCROLL
+
+    LTEXT           "Spontaneous Idle Weights (0.0 - 1.0):", -1, 18, 245, 200, 10
+
+    LTEXT           "Dancing:", -1, 18, 261, 66, 10
+    EDITTEXT        IDC_EDIT_PROB_DANCE, 90, 259, 48, 14, ES_AUTOHSCROLL
+    LTEXT           "Eat Martabak:", -1, 160, 261, 66, 10
+    EDITTEXT        IDC_EDIT_PROB_MARTABAK, 234, 259, 56, 14, ES_AUTOHSCROLL
+
+    LTEXT           "Drink Boba:", -1, 18, 280, 66, 10
+    EDITTEXT        IDC_EDIT_PROB_BOBA, 90, 278, 48, 14, ES_AUTOHSCROLL
+    LTEXT           "Pouting:", -1, 160, 280, 66, 10
+    EDITTEXT        IDC_EDIT_PROB_POUT, 234, 278, 56, 14, ES_AUTOHSCROLL
+
+    LTEXT           "Scratch / Wall:", -1, 18, 299, 66, 10
+    EDITTEXT        IDC_EDIT_PROB_SCRATCH, 90, 297, 48, 14, ES_AUTOHSCROLL
+
+    PUSHBUTTON      "Reset Defaults", IDC_BTN_RESET_DEFAULTS, 8, 332, 76, 16
+    DEFPUSHBUTTON   "OK", IDOK, 192, 332, 52, 16
+    PUSHBUTTON      "Cancel", IDCANCEL, 250, 332, 52, 16
+END
+
+#ifdef EMBED_OPTIMIZED_ASSETS
+#include "embedded_assets.rc"
+#endif

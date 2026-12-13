@@ -1,0 +1,777 @@
+{
+    "meta": {
+        "sheet_width": 512,
+        "sheet_height": 512,
+        "cell_width": 64,
+        "cell_height": 64,
+        "columns": 8,
+        "rows": 8,
+        "total_sprites": 64,
+        "recommended_fps": 14,
+        "image_format": "PNG",
+        "transparency": true,
+        "description": "High-speed electric sprint pixel-art chibi character sprite sheet with cyan/blue lightning, sparks, and motion trails across 8 directions."
+    },
+    "animations": {
+        "sprint_north": {
+            "direction": "N",
+            "description": "High-speed electric sprint facing north (back view)",
+            "frameCount": 8,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 0,
+                    "col": 0,
+                    "x": 0,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "acceleration",
+                    "description": "Leaning forward to initiate sprint north"
+                },
+                {
+                    "frame": 1,
+                    "row": 0,
+                    "col": 1,
+                    "x": 64,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_1",
+                    "description": "First forward stride north, arms pumping"
+                },
+                {
+                    "frame": 2,
+                    "row": 0,
+                    "col": 2,
+                    "x": 128,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_2",
+                    "description": "Fast alternating stride north with electric sparks"
+                },
+                {
+                    "frame": 3,
+                    "row": 0,
+                    "col": 3,
+                    "x": 192,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_3",
+                    "description": "Extended running stride north with forward momentum"
+                },
+                {
+                    "frame": 4,
+                    "row": 0,
+                    "col": 4,
+                    "x": 256,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_4",
+                    "description": "Alternating mid-sprint pose north"
+                },
+                {
+                    "frame": 5,
+                    "row": 0,
+                    "col": 5,
+                    "x": 320,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_5",
+                    "description": "Dynamic stride north with building cyan lightning"
+                },
+                {
+                    "frame": 6,
+                    "row": 0,
+                    "col": 6,
+                    "x": 384,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_6",
+                    "description": "Full-speed sprint north with electric trails"
+                },
+                {
+                    "frame": 7,
+                    "row": 0,
+                    "col": 7,
+                    "x": 448,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "deceleration",
+                    "description": "Slowing down north with trailing speed lines"
+                }
+            ]
+        },
+        "sprint_northeast": {
+            "direction": "NE",
+            "description": "High-speed electric sprint facing northeast (rear-right diagonal)",
+            "frameCount": 8,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 1,
+                    "col": 0,
+                    "x": 0,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "acceleration",
+                    "description": "Leaning forward to initiate sprint northeast"
+                },
+                {
+                    "frame": 1,
+                    "row": 1,
+                    "col": 1,
+                    "x": 64,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_1",
+                    "description": "First forward stride northeast, arms pumping"
+                },
+                {
+                    "frame": 2,
+                    "row": 1,
+                    "col": 2,
+                    "x": 128,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_2",
+                    "description": "Fast alternating stride northeast with electric sparks"
+                },
+                {
+                    "frame": 3,
+                    "row": 1,
+                    "col": 3,
+                    "x": 192,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_3",
+                    "description": "Extended running stride northeast with forward momentum"
+                },
+                {
+                    "frame": 4,
+                    "row": 1,
+                    "col": 4,
+                    "x": 256,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_4",
+                    "description": "Alternating mid-sprint pose northeast"
+                },
+                {
+                    "frame": 5,
+                    "row": 1,
+                    "col": 5,
+                    "x": 320,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_5",
+                    "description": "Dynamic stride northeast with building cyan lightning"
+                },
+                {
+                    "frame": 6,
+                    "row": 1,
+                    "col": 6,
+                    "x": 384,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_6",
+                    "description": "Full-speed sprint northeast with electric trails"
+                },
+                {
+                    "frame": 7,
+                    "row": 1,
+                    "col": 7,
+                    "x": 448,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "deceleration",
+                    "description": "Slowing down northeast with trailing speed lines"
+                }
+            ]
+        },
+        "sprint_east": {
+            "direction": "E",
+            "description": "High-speed electric sprint facing east (right profile)",
+            "frameCount": 8,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 2,
+                    "col": 0,
+                    "x": 0,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "acceleration",
+                    "description": "Leaning forward to initiate sprint east"
+                },
+                {
+                    "frame": 1,
+                    "row": 2,
+                    "col": 1,
+                    "x": 64,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_1",
+                    "description": "First forward stride east, arms pumping"
+                },
+                {
+                    "frame": 2,
+                    "row": 2,
+                    "col": 2,
+                    "x": 128,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_2",
+                    "description": "Fast alternating stride east with electric sparks"
+                },
+                {
+                    "frame": 3,
+                    "row": 2,
+                    "col": 3,
+                    "x": 192,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_3",
+                    "description": "Extended running stride east with forward momentum"
+                },
+                {
+                    "frame": 4,
+                    "row": 2,
+                    "col": 4,
+                    "x": 256,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_4",
+                    "description": "Alternating mid-sprint pose east"
+                },
+                {
+                    "frame": 5,
+                    "row": 2,
+                    "col": 5,
+                    "x": 320,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_5",
+                    "description": "Dynamic stride east with building cyan lightning"
+                },
+                {
+                    "frame": 6,
+                    "row": 2,
+                    "col": 6,
+                    "x": 384,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_6",
+                    "description": "Full-speed sprint east with electric trails"
+                },
+                {
+                    "frame": 7,
+                    "row": 2,
+                    "col": 7,
+                    "x": 448,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "deceleration",
+                    "description": "Slowing down east with trailing speed lines"
+                }
+            ]
+        },
+        "sprint_southeast": {
+            "direction": "SE",
+            "description": "High-speed electric sprint facing southeast (front-right diagonal)",
+            "frameCount": 8,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 3,
+                    "col": 0,
+                    "x": 0,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "acceleration",
+                    "description": "Leaning forward to initiate sprint southeast"
+                },
+                {
+                    "frame": 1,
+                    "row": 3,
+                    "col": 1,
+                    "x": 64,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_1",
+                    "description": "First forward stride southeast, arms pumping"
+                },
+                {
+                    "frame": 2,
+                    "row": 3,
+                    "col": 2,
+                    "x": 128,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_2",
+                    "description": "Fast alternating stride southeast with electric sparks"
+                },
+                {
+                    "frame": 3,
+                    "row": 3,
+                    "col": 3,
+                    "x": 192,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_3",
+                    "description": "Extended running stride southeast with forward momentum"
+                },
+                {
+                    "frame": 4,
+                    "row": 3,
+                    "col": 4,
+                    "x": 256,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_4",
+                    "description": "Alternating mid-sprint pose southeast"
+                },
+                {
+                    "frame": 5,
+                    "row": 3,
+                    "col": 5,
+                    "x": 320,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_5",
+                    "description": "Dynamic stride southeast with building cyan lightning"
+                },
+                {
+                    "frame": 6,
+                    "row": 3,
+                    "col": 6,
+                    "x": 384,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_6",
+                    "description": "Full-speed sprint southeast with electric trails"
+                },
+                {
+                    "frame": 7,
+                    "row": 3,
+                    "col": 7,
+                    "x": 448,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "deceleration",
+                    "description": "Slowing down southeast with trailing speed lines"
+                }
+            ]
+        },
+        "sprint_south": {
+            "direction": "S",
+            "description": "High-speed electric sprint facing south (front view)",
+            "frameCount": 8,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 4,
+                    "col": 0,
+                    "x": 0,
+                    "y": 256,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "acceleration",
+                    "description": "Leaning forward to initiate sprint south"
+                },
+                {
+                    "frame": 1,
+                    "row": 4,
+                    "col": 1,
+                    "x": 64,
+                    "y": 256,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_1",
+                    "description": "First forward stride south, arms pumping"
+                },
+                {
+                    "frame": 2,
+                    "row": 4,
+                    "col": 2,
+                    "x": 128,
+                    "y": 256,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_2",
+                    "description": "Fast alternating stride south with electric sparks"
+                },
+                {
+                    "frame": 3,
+                    "row": 4,
+                    "col": 3,
+                    "x": 192,
+                    "y": 256,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_3",
+                    "description": "Extended running stride south with forward momentum"
+                },
+                {
+                    "frame": 4,
+                    "row": 4,
+                    "col": 4,
+                    "x": 256,
+                    "y": 256,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_4",
+                    "description": "Alternating mid-sprint pose south"
+                },
+                {
+                    "frame": 5,
+                    "row": 4,
+                    "col": 5,
+                    "x": 320,
+                    "y": 256,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_5",
+                    "description": "Dynamic stride south with building cyan lightning"
+                },
+                {
+                    "frame": 6,
+                    "row": 4,
+                    "col": 6,
+                    "x": 384,
+                    "y": 256,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_6",
+                    "description": "Full-speed sprint south with electric trails"
+                },
+                {
+                    "frame": 7,
+                    "row": 4,
+                    "col": 7,
+                    "x": 448,
+                    "y": 256,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "deceleration",
+                    "description": "Slowing down south with trailing speed lines"
+                }
+            ]
+        },
+        "sprint_southwest": {
+            "direction": "SW",
+            "description": "High-speed electric sprint facing southwest (front-left diagonal)",
+            "frameCount": 8,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 5,
+                    "col": 0,
+                    "x": 0,
+                    "y": 320,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "acceleration",
+                    "description": "Leaning forward to initiate sprint southwest"
+                },
+                {
+                    "frame": 1,
+                    "row": 5,
+                    "col": 1,
+                    "x": 64,
+                    "y": 320,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_1",
+                    "description": "First forward stride southwest, arms pumping"
+                },
+                {
+                    "frame": 2,
+                    "row": 5,
+                    "col": 2,
+                    "x": 128,
+                    "y": 320,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_2",
+                    "description": "Fast alternating stride southwest with electric sparks"
+                },
+                {
+                    "frame": 3,
+                    "row": 5,
+                    "col": 3,
+                    "x": 192,
+                    "y": 320,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_3",
+                    "description": "Extended running stride southwest with forward momentum"
+                },
+                {
+                    "frame": 4,
+                    "row": 5,
+                    "col": 4,
+                    "x": 256,
+                    "y": 320,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_4",
+                    "description": "Alternating mid-sprint pose southwest"
+                },
+                {
+                    "frame": 5,
+                    "row": 5,
+                    "col": 5,
+                    "x": 320,
+                    "y": 320,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_5",
+                    "description": "Dynamic stride southwest with building cyan lightning"
+                },
+                {
+                    "frame": 6,
+                    "row": 5,
+                    "col": 6,
+                    "x": 384,
+                    "y": 320,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_6",
+                    "description": "Full-speed sprint southwest with electric trails"
+                },
+                {
+                    "frame": 7,
+                    "row": 5,
+                    "col": 7,
+                    "x": 448,
+                    "y": 320,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "deceleration",
+                    "description": "Slowing down southwest with trailing speed lines"
+                }
+            ]
+        },
+        "sprint_west": {
+            "direction": "W",
+            "description": "High-speed electric sprint facing west (left profile)",
+            "frameCount": 8,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 6,
+                    "col": 0,
+                    "x": 0,
+                    "y": 384,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "acceleration",
+                    "description": "Leaning forward to initiate sprint west"
+                },
+                {
+                    "frame": 1,
+                    "row": 6,
+                    "col": 1,
+                    "x": 64,
+                    "y": 384,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_1",
+                    "description": "First forward stride west, arms pumping"
+                },
+                {
+                    "frame": 2,
+                    "row": 6,
+                    "col": 2,
+                    "x": 128,
+                    "y": 384,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_2",
+                    "description": "Fast alternating stride west with electric sparks"
+                },
+                {
+                    "frame": 3,
+                    "row": 6,
+                    "col": 3,
+                    "x": 192,
+                    "y": 384,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_3",
+                    "description": "Extended running stride west with forward momentum"
+                },
+                {
+                    "frame": 4,
+                    "row": 6,
+                    "col": 4,
+                    "x": 256,
+                    "y": 384,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_4",
+                    "description": "Alternating mid-sprint pose west"
+                },
+                {
+                    "frame": 5,
+                    "row": 6,
+                    "col": 5,
+                    "x": 320,
+                    "y": 384,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_5",
+                    "description": "Dynamic stride west with building cyan lightning"
+                },
+                {
+                    "frame": 6,
+                    "row": 6,
+                    "col": 6,
+                    "x": 384,
+                    "y": 384,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_6",
+                    "description": "Full-speed sprint west with electric trails"
+                },
+                {
+                    "frame": 7,
+                    "row": 6,
+                    "col": 7,
+                    "x": 448,
+                    "y": 384,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "deceleration",
+                    "description": "Slowing down west with trailing speed lines"
+                }
+            ]
+        },
+        "sprint_northwest": {
+            "direction": "NW",
+            "description": "High-speed electric sprint facing northwest (rear-left diagonal)",
+            "frameCount": 8,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 7,
+                    "col": 0,
+                    "x": 0,
+                    "y": 448,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "acceleration",
+                    "description": "Leaning forward to initiate sprint northwest"
+                },
+                {
+                    "frame": 1,
+                    "row": 7,
+                    "col": 1,
+                    "x": 64,
+                    "y": 448,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_1",
+                    "description": "First forward stride northwest, arms pumping"
+                },
+                {
+                    "frame": 2,
+                    "row": 7,
+                    "col": 2,
+                    "x": 128,
+                    "y": 448,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_2",
+                    "description": "Fast alternating stride northwest with electric sparks"
+                },
+                {
+                    "frame": 3,
+                    "row": 7,
+                    "col": 3,
+                    "x": 192,
+                    "y": 448,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_3",
+                    "description": "Extended running stride northwest with forward momentum"
+                },
+                {
+                    "frame": 4,
+                    "row": 7,
+                    "col": 4,
+                    "x": 256,
+                    "y": 448,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_4",
+                    "description": "Alternating mid-sprint pose northwest"
+                },
+                {
+                    "frame": 5,
+                    "row": 7,
+                    "col": 5,
+                    "x": 320,
+                    "y": 448,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_5",
+                    "description": "Dynamic stride northwest with building cyan lightning"
+                },
+                {
+                    "frame": 6,
+                    "row": 7,
+                    "col": 6,
+                    "x": 384,
+                    "y": 448,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "sprint_6",
+                    "description": "Full-speed sprint northwest with electric trails"
+                },
+                {
+                    "frame": 7,
+                    "row": 7,
+                    "col": 7,
+                    "x": 448,
+                    "y": 448,
+                    "w": 64,
+                    "h": 64,
+                    "phase": "deceleration",
+                    "description": "Slowing down northwest with trailing speed lines"
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,438 @@
+{
+    "meta": {
+        "sheet_width": 512,
+        "sheet_height": 256,
+        "cell_width": 64,
+        "cell_height": 64,
+        "columns": 8,
+        "rows": 4,
+        "total_sprites": 32,
+        "image_format": "PNG",
+        "transparency": true,
+        "description": "Oneko-style pixel-art chibi character sprite sheet based on reference photographs. Light grey hoodie, white and lavender striped shirt, pink backpack, dark wavy hair, fair skin tone."
+    },
+    "animations": {
+        "scratch_self": {
+            "description": "Character sitting and scratching herself / grooming her head and hood with tiny hands",
+            "frameCount": 3,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 0,
+                    "col": 0,
+                    "x": 0,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Scratching head with left hand raised to hood"
+                },
+                {
+                    "frame": 1,
+                    "row": 0,
+                    "col": 1,
+                    "x": 64,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Scratching head with right hand raised to hood"
+                },
+                {
+                    "frame": 2,
+                    "row": 0,
+                    "col": 2,
+                    "x": 128,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Scratching head with both hands / alternating motion"
+                }
+            ]
+        },
+        "scratch_north_wall": {
+            "description": "Facing away/north while scratching the top wall with both hands raised",
+            "frameCount": 2,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 0,
+                    "col": 3,
+                    "x": 192,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Facing north, reaching up to scratch wall, left arm higher"
+                },
+                {
+                    "frame": 1,
+                    "row": 0,
+                    "col": 4,
+                    "x": 256,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Facing north, reaching up to scratch wall, right arm higher"
+                }
+            ]
+        },
+        "scratch_west_wall": {
+            "description": "Facing left/west while scratching the western wall with both hands",
+            "frameCount": 2,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 0,
+                    "col": 5,
+                    "x": 320,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Facing west, hands clawing forward-left, leaning back slightly"
+                },
+                {
+                    "frame": 1,
+                    "row": 0,
+                    "col": 6,
+                    "x": 384,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Facing west, hands clawing forward-left, leaning closer"
+                }
+            ]
+        },
+        "tired_yawn": {
+            "description": "Tired/yawning expression, rubbing sleepy eye",
+            "frameCount": 1,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 0,
+                    "col": 7,
+                    "x": 448,
+                    "y": 0,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Sitting facing front, yawning with tiny open mouth and rubbing eye"
+                }
+            ]
+        },
+        "walk_north": {
+            "description": "Walking north (back view facing away)",
+            "frameCount": 2,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 1,
+                    "col": 0,
+                    "x": 0,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Walking north, left foot forward, swinging arm"
+                },
+                {
+                    "frame": 1,
+                    "row": 1,
+                    "col": 1,
+                    "x": 64,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Walking north, right foot forward, alternating swing"
+                }
+            ]
+        },
+        "walk_northeast": {
+            "description": "Walking northeast (diagonal rear-right view)",
+            "frameCount": 2,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 1,
+                    "col": 2,
+                    "x": 128,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Walking northeast, stepping with right foot forward"
+                },
+                {
+                    "frame": 1,
+                    "row": 1,
+                    "col": 3,
+                    "x": 192,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Walking northeast, stepping with left foot forward"
+                }
+            ]
+        },
+        "walk_east": {
+            "description": "Walking east (right profile view)",
+            "frameCount": 2,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 1,
+                    "col": 4,
+                    "x": 256,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Walking east, left leg stepping forward"
+                },
+                {
+                    "frame": 1,
+                    "row": 1,
+                    "col": 5,
+                    "x": 320,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Walking east, right leg stepping forward"
+                }
+            ]
+        },
+        "walk_northwest": {
+            "description": "Walking northwest (diagonal rear-left view)",
+            "frameCount": 2,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 1,
+                    "col": 6,
+                    "x": 384,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Walking northwest, stepping with left foot forward"
+                },
+                {
+                    "frame": 1,
+                    "row": 1,
+                    "col": 7,
+                    "x": 448,
+                    "y": 64,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Walking northwest, stepping with right foot forward"
+                }
+            ]
+        },
+        "walk_south": {
+            "description": "Walking south (front view facing player)",
+            "frameCount": 2,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 2,
+                    "col": 0,
+                    "x": 0,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Walking south, left foot forward, swinging arm"
+                },
+                {
+                    "frame": 1,
+                    "row": 2,
+                    "col": 1,
+                    "x": 64,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Walking south, right foot forward, alternating swing"
+                }
+            ]
+        },
+        "walk_southwest": {
+            "description": "Walking southwest (diagonal front-left view)",
+            "frameCount": 2,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 2,
+                    "col": 2,
+                    "x": 128,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Walking southwest, stepping with left foot forward"
+                },
+                {
+                    "frame": 1,
+                    "row": 2,
+                    "col": 3,
+                    "x": 192,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Walking southwest, stepping with right foot forward"
+                }
+            ]
+        },
+        "walk_southeast": {
+            "description": "Walking southeast (diagonal front-right view)",
+            "frameCount": 2,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 2,
+                    "col": 4,
+                    "x": 256,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Walking southeast, stepping with right foot forward"
+                },
+                {
+                    "frame": 1,
+                    "row": 2,
+                    "col": 5,
+                    "x": 320,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Walking southeast, stepping with left foot forward"
+                }
+            ]
+        },
+        "walk_west": {
+            "description": "Walking west (left profile view)",
+            "frameCount": 2,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 2,
+                    "col": 6,
+                    "x": 384,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Walking west, right leg stepping forward"
+                },
+                {
+                    "frame": 1,
+                    "row": 2,
+                    "col": 7,
+                    "x": 448,
+                    "y": 128,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Walking west, left leg stepping forward"
+                }
+            ]
+        },
+        "sleeping": {
+            "description": "Sleeping curled up on the floor with small sleep indicators",
+            "frameCount": 2,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 3,
+                    "col": 0,
+                    "x": 0,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Curled up asleep, head down, eyes closed, tiny 'zZ' above"
+                },
+                {
+                    "frame": 1,
+                    "row": 3,
+                    "col": 1,
+                    "x": 64,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Curled up asleep, slight breath cycle shift, eyes closed, tiny 'zZ' above"
+                }
+            ]
+        },
+        "scratch_south_wall": {
+            "description": "Facing south, leaning forward scratching southern wall/ground",
+            "frameCount": 2,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 3,
+                    "col": 2,
+                    "x": 128,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Facing south, leaning forward scratching downwards, left hand lower"
+                },
+                {
+                    "frame": 1,
+                    "row": 3,
+                    "col": 3,
+                    "x": 192,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Facing south, leaning forward scratching downwards, right hand lower"
+                }
+            ]
+        },
+        "scratch_east_wall": {
+            "description": "Facing right/east while scratching the eastern wall",
+            "frameCount": 2,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 3,
+                    "col": 4,
+                    "x": 256,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Facing east, hands scratching forward-right, leaning back slightly"
+                },
+                {
+                    "frame": 1,
+                    "row": 3,
+                    "col": 5,
+                    "x": 320,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Facing east, hands scratching forward-right, leaning closer"
+                }
+            ]
+        },
+        "idle_sitting": {
+            "description": "Idle sitting pose, facing directly forward",
+            "frameCount": 1,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 3,
+                    "col": 6,
+                    "x": 384,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Sitting peacefully on the floor, hands in lap, facing forward calmly"
+                }
+            ]
+        },
+        "alert_surprised": {
+            "description": "Alert, startled or surprised idle expression",
+            "frameCount": 1,
+            "frames": [
+                {
+                    "frame": 0,
+                    "row": 3,
+                    "col": 7,
+                    "x": 448,
+                    "y": 192,
+                    "w": 64,
+                    "h": 64,
+                    "description": "Sitting/standing facing forward, eyes wide open in surprise, alert stance"
+                }
+            ]
+        }
+    }
+}
